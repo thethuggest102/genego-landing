@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GeNego — AI-платформа для переговоров</title>
+    <meta name="description" content="GeNego — AI-платформа, которая помогает готовиться, вести и анализировать переговоры. Повышайте win-rate и оптимизируйте сделки.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="#" class="header__logo">
+                <img class="header__logo-icon" src="assets/logo.png" alt="GeNego" width="36" height="36">
+                <span class="header__logo-text">GENEGO</span>
+            </a>
+            <nav class="header__nav" id="nav">
+                <a href="#features" class="header__link">Возможности</a>
+                <a href="#results" class="header__link">Результаты</a>
+                <a href="#how-it-works" class="header__link">Как работает</a>
+                <a href="#pricing" class="header__link">Тарифы</a>
+                <a href="#faq" class="header__link">FAQ</a>
+            </nav>
+            <a href="#contact" class="btn btn--primary header__cta">Записаться на демо</a>
+            <button class="header__burger" id="burger" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container hero__inner">
+            <div class="hero__content fade-up">
+                <div class="hero__badge">AI-платформа для переговоров</div>
+                <h1 class="hero__title">Переговоры — <span class="gradient-text">системно</span>, а&nbsp;не&nbsp;интуитивно</h1>
+                <p class="hero__subtitle">GeNego помогает готовиться к переговорам, вести их с ИИ-ассистентом в реальном времени и анализировать результаты. Повышайте win-rate всей команды.</p>
+                <div class="hero__actions">
+                    <a href="#contact" class="btn btn--primary btn--lg">Записаться на демо</a>
+                    <a href="#features" class="btn btn--outline btn--lg">Узнать больше</a>
+                </div>
+                <div class="hero__stats">
+                    <div class="hero__stat">
+                        <span class="hero__stat-value" data-count="12000">0</span>
+                        <span class="hero__stat-label">обученных специалистов</span>
+                    </div>
+                    <div class="hero__stat">
+                        <span class="hero__stat-value">30 лет</span>
+                        <span class="hero__stat-label">переговорной практики</span>
+                    </div>
+                    <div class="hero__stat">
+                        <span class="hero__stat-value">4.7%</span>
+                        <span class="hero__stat-label">улучшение условий сделок</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero__visual fade-up" style="animation-delay: 0.2s">
+                <div class="hero__card">
+                    <div class="hero__card-header">
+                        <div class="hero__card-dot hero__card-dot--red"></div>
+                        <div class="hero__card-dot hero__card-dot--yellow"></div>
+                        <div class="hero__card-dot hero__card-dot--green"></div>
+                        <span class="hero__card-title">GeNego Assistant</span>
+                    </div>
+                    <div class="hero__card-body">
+                        <div class="hero__chat-msg hero__chat-msg--user">
+                            <p>Контрагент настаивает на скидке 15%. Какую стратегию выбрать?</p>
+                        </div>
+                        <div class="hero__chat-msg hero__chat-msg--ai">
+                            <p>Анализ баланса сил показывает, что у вас сильная позиция. Рекомендую стратегию пакетного предложения: предложите скидку 7% в обмен на увеличение объёма на 25% и продление контракта.</p>
+                        </div>
+                        <div class="hero__chat-msg hero__chat-msg--ai">
+                            <p>Подготовлены 3 сценария переговоров с аргументацией.</p>
+                        </div>
+                        <div class="hero__typing">
+                            <span></span><span></span><span></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROBLEMS -->
+    <section class="problems" id="problems">
+        <div class="container">
+            <div class="section-header fade-up">
+                <h2 class="section-title">Переговоры без системы — <br>деньги на&nbsp;ветер</h2>
+                <p class="section-subtitle">4000 лет переговоры остаются ключевым бизнес-процессом. И всё ещё управляются интуицией, а не системой.</p>
+            </div>
+            <div class="problems__grid">
+                <div class="problems__card fade-up">
+                    <div class="problems__icon problems__icon--red">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
+                    </div>
+                    <h3 class="problems__title">Сделки затягиваются</h3>
+                    <p class="problems__text">Переговоры идут неделями и месяцами без чёткой стратегии и управления процессом.</p>
+                </div>
+                <div class="problems__card fade-up" style="animation-delay:0.1s">
+                    <div class="problems__icon problems__icon--red">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+                    </div>
+                    <h3 class="problems__title">Теряются деньги</h3>
+                    <p class="problems__text">Уступки делаются интуитивно. Без анализа баланса сил и просчитанных аргументов.</p>
+                </div>
+                <div class="problems__card fade-up" style="animation-delay:0.2s">
+                    <div class="problems__icon problems__icon--red">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/><line x1="1" y1="1" x2="23" y2="23"/></svg>
+                    </div>
+                    <h3 class="problems__title">Нет прозрачности</h3>
+                    <p class="problems__text">Невозможно понять, что пошло не так. Нет аналитики и контроля переговорного процесса.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header fade-up">
+                <h2 class="section-title">Три направления GeNego</h2>
+                <p class="section-subtitle">Полный цикл управления переговорами — от подготовки до анализа результатов</p>
+            </div>
+            <div class="features__grid">
+                <div class="features__card fade-up">
+                    <div class="features__number">01</div>
+                    <div class="features__icon features__icon--green">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                    </div>
+                    <h3 class="features__title">Подготовка</h3>
+                    <p class="features__text">Структурирование сделки: баланс сил, дизайн сделки, гипотезы по ценностям контрагента, интересы сторон, сценарии.</p>
+                    <ul class="features__list">
+                        <li>Анализ баланса сил</li>
+                        <li>Дизайн сделки и пакеты</li>
+                        <li>Сценарии переговоров</li>
+                        <li>Карта интересов сторон</li>
+                    </ul>
+                </div>
+                <div class="features__card features__card--accent fade-up" style="animation-delay:0.1s">
+                    <div class="features__number">02</div>
+                    <div class="features__icon features__icon--blue">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+                    </div>
+                    <h3 class="features__title">Ассистирование</h3>
+                    <p class="features__text">GeNego-советник в реальном времени: подсказывает аргументы, предлагает стратегии и варианты предложений.</p>
+                    <ul class="features__list">
+                        <li>ИИ-советник в реальном времени</li>
+                        <li>Аргументы и контраргументы</li>
+                        <li>GeNego-переговорщик 24/7</li>
+                        <li>Управление атмосферой</li>
+                    </ul>
+                </div>
+                <div class="features__card fade-up" style="animation-delay:0.2s">
+                    <div class="features__number">03</div>
+                    <div class="features__icon features__icon--purple">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                    </div>
+                    <h3 class="features__title">Развитие компетенций</h3>
+                    <p class="features__text">После переговоров: разбор стратегии, аналитика, оценка результатов. ИИ-тьютор для обучения сотрудников.</p>
+                    <ul class="features__list">
+                        <li>Разбор стратегии и тактик</li>
+                        <li>Аналитика переговоров</li>
+                        <li>ИИ-тьютор для обучения</li>
+                        <li>Корпоративная память</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RESULTS -->
+    <section class="results" id="results">
+        <div class="container">
+            <div class="section-header fade-up">
+                <h2 class="section-title">Результаты для бизнеса</h2>
+                <p class="section-subtitle">Измеримый эффект уже в первых сделках</p>
+            </div>
+            <div class="results__grid">
+                <div class="results__card fade-up">
+                    <div class="results__value"><span data-count="30">0</span>%</div>
+                    <div class="results__label">сокращение цикла сделки</div>
+                    <p class="results__desc">За счёт системной подготовки и управления переговорным процессом</p>
+                </div>
+                <div class="results__card fade-up" style="animation-delay:0.1s">
+                    <div class="results__value">4.7%</div>
+                    <div class="results__label">улучшение условий</div>
+                    <p class="results__desc">Просчитанные стратегии и аргументы помогают добиваться лучших условий</p>
+                </div>
+                <div class="results__card fade-up" style="animation-delay:0.2s">
+                    <div class="results__value">100%</div>
+                    <div class="results__label">прозрачность</div>
+                    <p class="results__desc">Полная аналитика — вы точно знаете, какие решения приводят к результату</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="steps" id="how-it-works">
+        <div class="container">
+            <div class="section-header fade-up">
+                <h2 class="section-title">Как начать работу</h2>
+                <p class="section-subtitle">От первой встречи до результата — 4 простых шага</p>
+            </div>
+            <div class="steps__timeline">
+                <div class="steps__line"></div>
+                <div class="steps__item fade-up">
+                    <div class="steps__number">1</div>
+                    <div class="steps__content">
+                        <h3>Разбираем ваши процессы</h3>
+                        <p>Анализируем текущие переговорные практики, выявляем точки роста и потенциал улучшения.</p>
+                    </div>
+                </div>
+                <div class="steps__item fade-up" style="animation-delay:0.1s">
+                    <div class="steps__number">2</div>
+                    <div class="steps__content">
+                        <h3>Выявляем точки роста</h3>
+                        <p>Определяем, где теряются деньги и время. Формируем стратегию внедрения GeNego.</p>
+                    </div>
+                </div>
+                <div class="steps__item fade-up" style="animation-delay:0.2s">
+                    <div class="steps__number">3</div>
+                    <div class="steps__content">
+                        <h3>Настраиваем под ваши кейсы</h3>
+                        <p>Адаптируем платформу под специфику ваших переговоров, загружаем контекст и данные.</p>
+                    </div>
+                </div>
+                <div class="steps__item fade-up" style="animation-delay:0.3s">
+                    <div class="steps__number">4</div>
+                    <div class="steps__content">
+                        <h3>Запускаем пилот</h3>
+                        <p>Показываем результат на реальных сделках. Первые эффекты — уже в первых переговорах.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-header fade-up">
+                <h2 class="section-title">Тарифы</h2>
+                <p class="section-subtitle">Выберите подходящий план для вашей команды</p>
+            </div>
+            <div class="pricing__grid">
+                <div class="pricing__card fade-up">
+                    <div class="pricing__name">Старт</div>
+                    <div class="pricing__desc">Для небольших команд, которые хотят попробовать</div>
+                    <div class="pricing__price">По запросу</div>
+                    <ul class="pricing__features">
+                        <li>До 5 пользователей</li>
+                        <li>Подготовка к переговорам</li>
+                        <li>Базовая аналитика</li>
+                        <li>Email-поддержка</li>
+                    </ul>
+                    <a href="#contact" class="btn btn--outline btn--block">Оставить заявку</a>
+                </div>
+                <div class="pricing__card pricing__card--popular fade-up" style="animation-delay:0.1s">
+                    <div class="pricing__badge">Популярный</div>
+                    <div class="pricing__name">Бизнес</div>
+                    <div class="pricing__desc">Для команд, которые ведут переговоры каждый день</div>
+                    <div class="pricing__price">По запросу</div>
+                    <ul class="pricing__features">
+                        <li>До 20 пользователей</li>
+                        <li>Подготовка + ассистирование</li>
+                        <li>Расширенная аналитика</li>
+                        <li>ИИ-переговорщик 24/7</li>
+                        <li>Приоритетная поддержка</li>
+                    </ul>
+                    <a href="#contact" class="btn btn--primary btn--block">Записаться на демо</a>
+                </div>
+                <div class="pricing__card fade-up" style="animation-delay:0.2s">
+                    <div class="pricing__name">Корпорация</div>
+                    <div class="pricing__desc">Для крупных компаний с комплексными переговорами</div>
+                    <div class="pricing__price">Индивидуально</div>
+                    <ul class="pricing__features">
+                        <li>Безлимит пользователей</li>
+                        <li>Полный цикл GeNego</li>
+                        <li>Корпоративная память</li>
+                        <li>ИИ-тьютор для обучения</li>
+                        <li>Выделенный менеджер</li>
+                        <li>Интеграция с CRM</li>
+                    </ul>
+                    <a href="#contact" class="btn btn--outline btn--block">Связаться</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header fade-up">
+                <h2 class="section-title">Частые вопросы</h2>
+            </div>
+            <div class="faq__list">
+                <div class="faq__item fade-up">
+                    <button class="faq__question" aria-expanded="false">
+                        <span>Как GeNego помогает во время переговоров?</span>
+                        <svg class="faq__chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq__answer">
+                        <p>GeNego работает как ИИ-советник: анализирует контекст переговоров, подсказывает аргументы и контраргументы, предлагает стратегии и варианты пакетных предложений в реальном времени. Также может вести диалог от вашего имени под вашим контролем.</p>
+                    </div>
+                </div>
+                <div class="faq__item fade-up">
+                    <button class="faq__question" aria-expanded="false">
+                        <span>Для каких переговоров подходит платформа?</span>
+                        <svg class="faq__chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq__answer">
+                        <p>GeNego подходит для любых B2B-переговоров: продажи и закупки, партнёрства, сложные сделки. Платформа адаптируется под специфику вашей отрасли и типов сделок.</p>
+                    </div>
+                </div>
+                <div class="faq__item fade-up">
+                    <button class="faq__question" aria-expanded="false">
+                        <span>Какая экспертиза лежит в основе GeNego?</span>
+                        <svg class="faq__chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq__answer">
+                        <p>За продуктом стоит 30 лет реальной переговорной практики и 12 000+ обученных специалистов. Технология основана на синтезе лучших мировых переговорных школ и практике топ-менеджеров.</p>
+                    </div>
+                </div>
+                <div class="faq__item fade-up">
+                    <button class="faq__question" aria-expanded="false">
+                        <span>Как быстро можно увидеть результат?</span>
+                        <svg class="faq__chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq__answer">
+                        <p>Первые эффекты видны уже в первых сделках после внедрения. Мы начинаем с пилотного проекта, чтобы показать результат на ваших реальных кейсах.</p>
+                    </div>
+                </div>
+                <div class="faq__item fade-up">
+                    <button class="faq__question" aria-expanded="false">
+                        <span>Безопасны ли данные переговоров?</span>
+                        <svg class="faq__chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq__answer">
+                        <p>Да. Все данные хранятся в защищённом контуре, доступ строго ограничен. Мы соблюдаем стандарты информационной безопасности и готовы работать в периметре вашей инфраструктуры.</p>
+                    </div>
+                </div>
+                <div class="faq__item fade-up">
+                    <button class="faq__question" aria-expanded="false">
+                        <span>Можно ли интегрировать GeNego с нашей CRM?</span>
+                        <svg class="faq__chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq__answer">
+                        <p>Да, на тарифе «Корпорация» мы обеспечиваем интеграцию с вашей CRM-системой и другими инструментами для бесшовного процесса.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA + CONTACT FORM -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact__inner fade-up">
+                <div class="contact__info">
+                    <h2 class="contact__title">Готовы вести переговоры системно?</h2>
+                    <p class="contact__text">Оставьте заявку — мы покажем GeNego на вашем реальном кейсе и продемонстрируем, как платформа улучшит результаты вашей команды.</p>
+                    <div class="contact__benefits">
+                        <div class="contact__benefit">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Бесплатная демонстрация</span>
+                        </div>
+                        <div class="contact__benefit">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Разбор вашего кейса</span>
+                        </div>
+                        <div class="contact__benefit">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Без обязательств</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact__form" id="contactForm" novalidate>
+                    <div class="form__group">
+                        <label for="name" class="form__label">Имя</label>
+                        <input type="text" id="name" class="form__input" placeholder="Ваше имя" required>
+                    </div>
+                    <div class="form__group">
+                        <label for="company" class="form__label">Компания</label>
+                        <input type="text" id="company" class="form__input" placeholder="Название компании" required>
+                    </div>
+                    <div class="form__group">
+                        <label for="email" class="form__label">Email</label>
+                        <input type="email" id="email" class="form__input" placeholder="email@company.com" required>
+                    </div>
+                    <div class="form__group">
+                        <label for="phone" class="form__label">Телефон</label>
+                        <input type="tel" id="phone" class="form__input" placeholder="+7 (___) ___-__-__">
+                    </div>
+                    <div class="form__group">
+                        <label for="message" class="form__label">Сообщение <span class="form__optional">(необязательно)</span></label>
+                        <textarea id="message" class="form__input form__textarea" placeholder="Расскажите о ваших переговорных задачах" rows="3"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--block btn--lg">Записаться на демо</button>
+                    <p class="form__disclaimer">Нажимая кнопку, вы соглашаетесь с обработкой персональных данных</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div class="footer__top">
+                <div class="footer__brand">
+                    <a href="#" class="header__logo">
+                        <img class="header__logo-icon" src="assets/logo.png" alt="GeNego" width="36" height="36">
+                        <span class="header__logo-text">GENEGO</span>
+                    </a>
+                    <p class="footer__tagline">AI-платформа для переговоров</p>
+                </div>
+                <div class="footer__links">
+                    <div class="footer__col">
+                        <h4>Продукт</h4>
+                        <a href="#features">Возможности</a>
+                        <a href="#results">Результаты</a>
+                        <a href="#pricing">Тарифы</a>
+                    </div>
+                    <div class="footer__col">
+                        <h4>Компания</h4>
+                        <a href="#faq">FAQ</a>
+                        <a href="#contact">Контакты</a>
+                    </div>
+                    <div class="footer__col">
+                        <h4>Контакты</h4>
+                        <a href="https://genego.org" target="_blank">genego.org</a>
+                        <a href="mailto:hello@genego.org">hello@genego.org</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2024–2026 GeNego. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
